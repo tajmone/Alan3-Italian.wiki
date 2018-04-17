@@ -9,24 +9,49 @@ I use the Wiki to gather some notes and links to resources relating to my transl
 
 <!-- MarkdownTOC autolink="true" bracket="round" autoanchor="false" lowercase="only_ascii" uri_encoding="true" levels="1,2,3" -->
 
-- [Italian Implementations References](#italian-implementations-references)
+- [Referenced Italian Implementations](#referenced-italian-implementations)
+    - [Inform 6](#inform-6)
+    - [Inform 7](#inform-7)
+- [Referenced Documentation](#referenced-documentation)
 
 <!-- /MarkdownTOC -->
 
 -----
 
 
-# Italian Implementations References
+# Referenced Italian Implementations
 
 During my translation work, I'm studying the source files of the Inform 6 and Inform 7 Italian libraries/extensions, as a reference guide to how the English grammar was adapted to cover Italian linguistic differences, as well as trying to use a consistent choice of how verbs, nouns and messages are rendered.
 
 I've uploaded to this Wiki the relevant source files of the Italian libraries which I'll be referencing in my notes:
 
-- [`italian.h`][italian.h]
-- [`italiang.h`][italiang.h]
+## Inform 6
+
+__Infit__ (Italian Inform Library) by Giovanni Riccardi, v2.5:
+
+- [`italian.h`][italian.h] — The Inform Language Definition File for Italian.
+- [`italiang.h`][italiang.h] — The Italian Grammar File.
+
+## Inform 7
+
+__Italian Language__ by Massimo Stella (and Leonardo Boselli), version `2/140814`, for Inform 7 build `6L38`:
+
 - [`Italian-Language__6L38.i7x`][Italian.i7x]
 
 For more details on these files, and their license terms, see the [Inform Italian] page.
+
+# Referenced Documentation
+
+In these pages I also reference and quote the following documents and articles:
+
+- "[English versus Italian]" — by Max Bianchi, 2007.
+- *[The Inform Designer's Manual]* (4th Ed) — by Graham Nelson, 1994–2001; 572pp. Aka *DM4*.
+ 
+
+[English versus Italian]: http://www.tads.org/xlat3/En_vs_It.htm "Read Max Bianchi's article 'English versus Italian' (2007)"
+
+[The Inform Designer's Manual]: http://inform-fiction.org/manual/html/index.html "Read 'The Inform Designer's Manual' online (4th Ed, 2001)"
+
 
 [italian.h]: ./italian.h "Inform 6 Infit library, by Giovanni Riccardi: 'italian.h'"
 [italiang.h]: ./italiang.h "Inform 6 Infit library, by Giovanni Riccardi: 'italiang.h'"
