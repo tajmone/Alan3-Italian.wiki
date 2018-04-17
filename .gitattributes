@@ -1,0 +1,107 @@
+################################################################################
+# Alan IF 3 Standard Library Italian Translation Project's Wiki                #
+# https://github.com/tajmone/Alan3-Italian/wiki                                #
+################################################################################
+
+# Set Git's default behaviour to text-files autodetection, in case users don't
+# have `core.autocrlf` set:
+* text=auto
+
+# ==============================================================================
+#                      File Extensions Setting: Text/Binary                     
+# ==============================================================================
+# Explicitly declare all used file extensions as either text or binary, and tell
+# Git how to handle line-endings normalization.
+
+## ==========
+## Alan Files
+## ==========
+*.a3c      binary
+*.alan     text
+*.i        text
+*.ifid     text
+
+## =====================
+## Inform 6 Source Files
+## =====================
+*.h        text
+
+## =====================
+## Inform 7 Source Files
+## =====================
+*.i7x      text eol=lf
+*.ni       text eol=lf
+
+## ===================
+## DOCUMENTATION FILES
+## ===================
+*.docx       binary
+*.markdown   text
+*.md         text
+*.pdf        binary
+*.txt        text
+COPYING      text
+LICENSE      text
+
+## ============
+## CONFIG FILES
+## ============
+*.cnf          text
+*.conf         text
+*.config       text
+*.ini          text
+*.prefs        text
+.editorconfig  text
+.gitattributes text
+.gitconfig     text
+.gitignore     text
+.gitmodules    text
+
+
+# ==============================================================================
+#                                GitHub Linguist                                
+# ==============================================================================
+# Just some Linguist settings, hoping that the Wiki will highlight correctly
+# the code blocks syntax.
+# https://github.com/github/linguist
+#
+# Manually define/override some extension so that GitHub's Linguist library can
+# use proper syntax highlighting on GitHub's WebUI.
+#
+# Supported IF Syntaxes by Linguist:
+# =================================
+# https://github.com/github/linguist/blob/master/lib/linguist/languages.yml
+# 
+# - Alan:     not supported
+# - Inform 6: not supported
+# - Inform 7: supported as "Inform 7" and "Inform7" (ext: ".ni", ".i7x")
+
+
+
+## =================
+## Alan Source Files
+## =================
+# Even if Alan syntax is not currently supported, hopefully these settings
+# might prevent wrong syntax guesses, or become relevant in the future.
+*.alan    linguist-language=Alan
+*.i       linguist-language=Alan
+*.alan    linguist-detectable=true
+*.i       linguist-detectable=true
+
+
+## =====================
+## Inform 6 Source Files
+## =====================
+# Even if Inform 6 syntax is not currently supported, hopefully these settings
+# might prevent wrong syntax guesses, or become relevant in the future.
+*.h       linguist-language=Inform6
+
+
+
+## Sample Patterns
+## ---------------------------
+# *.ext    linguist-detectable=true
+# *.ext    linguist-documentation=true
+# *.ext    linguist-generated=true
+# *.ext    linguist-language=LANG
+# *.ext    linguist-vendored=true
