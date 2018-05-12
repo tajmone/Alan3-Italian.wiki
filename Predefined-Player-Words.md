@@ -1,5 +1,6 @@
 # Alan's Predefined Player Words
 
+Predefined Player Words are a list of hardcoded words which are treated specially by the parser when encountered in the player's input.
 
 -----
 
@@ -9,6 +10,7 @@
 
 - [About Predefined Player Words](#about-predefined-player-words)
 - [Changing The Predefined Player Words](#changing-the-predefined-player-words)
+- [Player Words and i18n](#player-words-and-i18n)
 - [Alan Source Code References](#alan-source-code-references)
 
 <!-- /MarkdownTOC -->
@@ -31,18 +33,40 @@ The follwing table resumes the predefined _player words_ of the supported langua
 
 | language |         ALL         |      AND      |        BUT        |     THEM     |            NOISE             |
 |----------|---------------------|---------------|-------------------|--------------|------------------------------|
-| English  | `all`, `everything` | `and`, `then` | `but`, `except`   | `them`       | `go`, `the`                  |
+| English  | `all`, `everything` | `and`, `then` | `but`, `except`   | `them`       | `go`, _`the`_\*                  |
 | Swedish  | `alla`, `allt`      | `och`         | `förutom`, `utom` | `dem`, `dom` | `gå`                         |
 | German   | `alles`             | `und`         | `ausser`          | `sie`        | `das`, `der`, `die`, `gehen` |
 
+> __`the`\* WARNING__ — Contrary to what stated in Alan's _Reference Manual_,__ `the` _is not_ a NOISE WORD__ (as can be seen from Alan source code below).
+> 
+> This wrong information has led me to go round in circles for over a week, because I was attempting to create synonyms for `'the'` and getting the following compiler error:
+> 
+> ```
+> 321 W : Synonym target word 'the' not defined.
+> ```
+> 
+> I had then jumped to the (erroneous) conclusion that the hardcoded Player Words (or some of them) could not localized by creating synonyms with their Italian equivalents, and that these were being handled opaquely by the compiler and that there would be no other solution to the problem except by adding Italian as a new supported language fully hardcoded in Alan source files.
+> 
+>  But when I tried to create a synonym for `go`, and succeeded, I realized that the problem was due the fact that `the` is _not_ a NOISE WORD, and that indeed _it is possible_ to create custom synonyms for all the Player Words.
+>  
+>  Unfortunately, the Appendix sections dealing with localizing Alan to other languages are yet in TBD stage, and Player Words are currently not documented in depth, so we have to gain insight by testing them in compiled adventure files, or by looking at the Alan source code — the latter being the safest approach, because as seen with the noise word `the`, the Manual doesn' always reflect the current state of the language. 
+
+
 # Changing The Predefined Player Words
 
-The predefined player words are hardcoded into Alan (see below), and currently there is no way to redefine them.
+The predefined player words are hardcoded into Alan (see below), and currently there is no way to redefine them; but you can create synonyms for them.
 
 > __NOTE__ — On Alan's planning board there are currently two proposals to overcome this limitation and allow using unsupported languages without having to edit and recompile Alan source files:
 > 
 > 1. Implementing a `NEW` clause to (re)define new player words. <sup>([Pivotal #3991234])</sup>
 > 2. Via external translation files. <sup>([Pivotal #3991235])</sup>
+
+
+# Player Words and i18n
+
+If you're localizing Alan to another language, your main concern is that none of the predefined Player Words conflict with other meaningful words in the language you're targetting. 
+
+By default, Alan uses the English as the base language, unless you explicitly specify another language via `OPTIONS`. If one of the English Player Words should conflict with the target language you're targetting (in your own adventure, or if translating the Standard Library to that locale), you can always use one of the other supported languages as a base language (ie, Germaan and Swedish); after all, you're going to create synonims for the Player Words to enable their use in the target language, and you'r also going to translate the system messages, therefore it doesn't really matter which language you use as a base language.
 
 # Alan Source Code References
 
