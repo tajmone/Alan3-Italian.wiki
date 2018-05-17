@@ -1,0 +1,134 @@
+--==============================================================================
+--| "GIVE AND TAKE" v1 (2018/05/17)                              | Alan 3.0beta5
+--|  by Tristano Ajmone                                          | Public Domain
+--==============================================================================
+--| This is a small demo to illustrate potential conflicts, workarounds and known
+--| Alan limitations in dealing with:
+--|
+--| (1) Italian verbs TAKE FROM (prendi da) and GIVE (dai) when player types
+--|     "prendi dai" (masc.plur.) and "dai" (imperative).
+--| (2) Prepositions which have apostrophe contraction forms (all', dall', etc.)
+--|     and how aliasing can't solve the problem.
+--|
+--| This is a small scale, minimal viable reproduction of the problem, and many
+--| other cases of potential conflicts are not dealt with herein. Possibly:
+--|   "dallo" = "give it"      (masc.sing.) OR "from the" (masc.sing.)
+--|   "dalla" = "give it"      (femm.sing.) OR "from the" (femm.sing.)
+--|   "dalle" = "give them"    (femm.plur.) OR "from the" (femm.plur.)
+--|   "dagli" = "give to him"  (masc.plur.) OR "from the" (masc.plur.)
+--|   "dalle" = "give to ther" (femm.plur.) OR "from the" (femm.plur.)
+--+-----------------------------------------------------------------------------
+THE lounge IsA LOCATION
+END THE lounge.
+
+THE Bob IsA ACTOR AT lounge.
+END THE Bob.
+
+THE maestri IsA ACTOR AT lounge.
+-- "maestri" (male teachers) masculine plural
+END THE maestri.
+
+THE mela IsA OBJECT AT lounge.
+-- "mela" (apple) femminine singular
+END THE mela.
+
+THE albero IsA ACTOR AT lounge.
+--| "albero" (tree) masculine singular
+  NAME albero.
+  NAME 'l''albero'. --> make l'albero = albero
+END THE albero.
+--| FAILED attempts to make the parser understand: dall'albero = da albero
+--| None of the following works:
+-- SYNONYMS 'dall''' = da.                   --> doesn't catch "dall'albero"
+-- SYNONYMS 'dall''albero' = 'da', 'albero'. --> Err: 103 E
+-- SYNONYMS 'dall''albero' = da albero.      --> Err: 102 E
+--|
+--| It seems like Alan simply can't be made to handle all the various prepositions
+--| with apostrophe, which means that these will never work:
+--|
+--|   dall'<noun m.s.> = from the <noun>
+--|   dell'<noun m.s.> =   of the <noun>
+--|   nell'<noun m.s.> =   in the <noun>
+--|   sull'<noun m.s.> =   on the <noun>
+--|    all'<noun m.s.> =   to the <noun>
+--|
+--| ... unless we impose on the final player not to use the apostrophe -- which
+--| is quite a demanding expectation, for we'd be asking him/her to forget good
+--| linguistic habits in favour of broken Italian. Or we could ask the player to
+--| add a space between the preposition and the noun (eg: dall' albero), which
+--| sounds more reasonable (but just about so). Anyhow, this is a limit which
+--| affects the player experience, and most liekly one that will affect not only
+--| Italian but other languages which use apostrophes in prepositions (French).
+
+--==============================================================================
+-- GIVE TO
+--==============================================================================
+--| "dai mela a Bob"      (give apple to Bob)
+--| "dai mela ai maestri" (give apple to teachers)
+
+SYNTAX give = 'dai' (obj) 'a' (recipient)
+  WHERE obj ISA OBJECT
+    ELSE SAY "$1 non è un oggetto!".
+  AND recipient ISA ACTOR
+    ELSE SAY "$2 non è un attore!".
+
+SYNTAX give = 'dai' (obj) 'all' (recipient). --> YES, this doesn't conflict with 'ALL'!
+
+SYNONYMS
+    alla, allo   = a.   -- alla (fem.sing.) | allo (masc.sing.)
+    alle, ai     = a.   -- alle (fem.plur.) | ai   (masc.plur)
+    'all'''      = a.   -- all' / all (masc.sing.)
+
+--  all          = a.   --| CAN'T BE USED AS ALTERNATIVE because of conflict with
+--|                         English ALL word:
+--| 333 E : The word 'all' is defined to be both a synonym and another word class.
+--|
+--| Beside, " all " isn't correct Italian, but could have been a workaround to the
+--| limitation mentioned above.
+
+--==============================================================================
+-- TAKE FROM
+--==============================================================================
+--| "prendi mela da Bob"       (take apple from Bob)
+--| "prendi mela dai maestri"  (take apple from teachers)
+--| "prendi mela dall'albero"* (take apple from tree)
+--|
+--| * doesn't work! only "dall' albero" or "dall albero" work.
+
+SYNTAX take_from = 'prendi' (obj) 'da' (recipient)
+  WHERE obj ISA OBJECT
+    ELSE SAY "$1 non è un oggetto!".
+  AND recipient ISA ACTOR
+    ELSE SAY "$2 non è un attore!".
+
+SYNTAX take_from = 'prendi' (obj) 'dai' (recipient). --> YES, this doesn't conflict with verb 'dai'!
+
+
+ADD TO EVERY OBJECT
+
+  VERB give
+    DOES ONLY
+      "Dai $+1 a $+2."
+  END VERB.
+
+  VERB take_from
+    DOES ONLY
+      "Prendi $+1 da $+2."
+  END VERB.
+
+END ADD TO OBJECT.
+
+SYNONYMS
+    dalla, dallo   = da. -- dalla (fem.sing.) | dallo (masc.sing.)
+    dalle          = da. -- dalle (fem.plur.)
+
+    'dall''', dall = da. -- dall' / dall (masc.sing.)*
+--| * " dall " is not correct Italian, but a workaround to the limitation mentioned above.
+
+--  dai = da.            -- dai (masc.plur.) | CAN'T BE USED AS ALTERNATIVE because
+--|                                            of conflict with 'dai' verb:
+--| 333 E : The word 'dai' is defined to be both a synonym and another word class.
+
+--------------------------------------------------------------------------------
+
+Start at lounge.

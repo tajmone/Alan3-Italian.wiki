@@ -66,7 +66,7 @@ The predefined player words are hardcoded into Alan (see below), and currently t
 
 If you're localizing Alan to another language, your main concern is that none of the predefined Player Words conflict with other meaningful words in the language you're targetting. 
 
-By default, Alan uses the English as the base language, unless you explicitly specify another language via `OPTIONS`. If one of the English Player Words should conflict with the target language you're targetting (in your own adventure, or if translating the Standard Library to that locale), you can always use one of the other supported languages as a base language (ie, Germaan and Swedish); after all, you're going to create synonims for the Player Words to enable their use in the target language, and you'r also going to translate the system messages, therefore it doesn't really matter which language you use as a base language.
+By default, Alan uses English as the base language, unless you explicitly specify another language via `OPTIONS`. If one of the English Player Words should conflict with the target language you're targetting (in your own adventure, or if translating the Standard Library to that locale), you can always switch to another supported languages as the base language (ie, Germaan and Swedish) — after all, you're going anyway to create synonims for the Player Words to enable their use in the target language, and you'r also going to translate the system messages, therefore it doesn't really matter which language you use as a base language since in the final adventure it won't be exposed to the player.
 
 # Alan Source Code References
 
