@@ -11,6 +11,7 @@ Predefined Player Words are a list of hardcoded words which are treated speciall
 - [About Predefined Player Words](#about-predefined-player-words)
 - [Changing The Predefined Player Words](#changing-the-predefined-player-words)
 - [Player Words and i18n](#player-words-and-i18n)
+    - [Italian Player Words](#italian-player-words)
 - [Alan Source Code References](#alan-source-code-references)
 
 <!-- /MarkdownTOC -->
@@ -37,7 +38,7 @@ The follwing table resumes the predefined _player words_ of the supported langua
 | Swedish  | `alla`, `allt`      | `och`         | `förutom`, `utom` | `dem`, `dom` | `gå`                         |
 | German   | `alles`             | `und`         | `ausser`          | `sie`        | `das`, `der`, `die`, `gehen` |
 
-> __`the`\* WARNING__ — Contrary to what stated in Alan's _Reference Manual_,__ `the` _is not_ a NOISE WORD__ (as can be seen from Alan source code below).
+> __`the`\* WARNING__ — Contrary to what stated in Alan's _Reference Manual_, __`the` _is not_ a NOISE WORD__ (as can be seen from Alan source code below).
 > 
 > This wrong information has led me to go round in circles for over a week, because I was attempting to create synonyms for `'the'` and getting the following compiler error:
 > 
@@ -67,6 +68,22 @@ The predefined player words are hardcoded into Alan (see below), and currently t
 If you're localizing Alan to another language, your main concern is that none of the predefined Player Words conflict with other meaningful words in the language you're targetting. 
 
 By default, Alan uses English as the base language, unless you explicitly specify another language via `OPTIONS`. If one of the English Player Words should conflict with the target language you're targetting (in your own adventure, or if translating the Standard Library to that locale), you can always switch to another supported languages as the base language (ie, Germaan and Swedish) — after all, you're going anyway to create synonims for the Player Words to enable their use in the target language, and you'r also going to translate the system messages, therefore it doesn't really matter which language you use as a base language since in the final adventure it won't be exposed to the player.
+
+## Italian Player Words
+
+Implementation of Player Words in Italian is handled in the [`lib_supplemento.i`][lib_supplemento] library module.
+
+Here are the Italian words, implemented as synonyms:
+
+|   ALL   |  AND  |    BUT    | THEM |  NOISE  |
+|---------|-------|-----------|------|---------|
+| `tutto` | `e`   | `tranne`  |      | `il`    |
+| `tutti` | `poi` | `eccetto` |      | `lo`    |
+| `tutte` |       | `escluso` |      | `la`    |
+|         |       | `esclusa` |      | `i`     |
+|         |       | `esclusi` |      | `gli`   |
+|         |       | `escluse` |      | `le`    |
+|         |       |           |      | `'l'''` |
 
 # Alan Source Code References
 
@@ -123,6 +140,17 @@ void prepareWords(void)
 ```
 
 
+
+<!-----------------------------------------------------------------------------
+                               REFERENCE LINKS                                
+------------------------------------------------------------------------------>
+
+<!-- Alan ITA Links ---------------------------------------------------------->
+
+[lib_supplemento]: https://github.com/tajmone/Alan3-Italian/blob/master/alanlib_ita/lib_supplemento.i "View the source file"
+
+
+<!-- Pivotal ----------------------------------------------------------------->
 
 
 <!-- Pivotal #3991234 » Language texts in external files  -->

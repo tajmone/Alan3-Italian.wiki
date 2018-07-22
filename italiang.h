@@ -70,78 +70,78 @@ System_file;
 
 
 Verb meta 'fullscore' 'full' 'punti'
-  *           -> FullScore
-  * 'score'         -> FullScore;
+  *                                       -> FullScore
+  * 'score'                               -> FullScore;
 
 Verb meta 'modalit@`a' 'modalita'
-  * 'breve'/'corta'       -> LMode3
-  * 'normale'         -> LMode1
-  * 'lunga'/'completa'        -> LMode2;
+  * 'breve'/'corta'                       -> LMode3
+  * 'normale'                             -> LMode1
+  * 'lunga'/'completa'                    -> LMode2;
 
 Verb meta 'superbrief' 'short' 'breve'
-  *           -> LMode3;
+  *                                       -> LMode3;
 
 Verb meta 'verbose' 'long' 'lungo'
-  *           -> LMode2;
+  *                                       -> LMode2;
 
 Verb meta 'brief' 'normal' 'normale'
-  *           -> LMode1;
+  *                                       -> LMode1;
 
 Verb meta 'notify' 'notifica'
-  * 'on'/'attivata'       -> NotifyOn
-  * 'off'/'disattivata'       -> NotifyOff;
+  * 'on'/'attivata'                       -> NotifyOn
+  * 'off'/'disattivata'                   -> NotifyOff;
 
 Verb meta 'pronouns' 'nouns' 'pronomi'
-  *           -> Pronouns;
+  *                                       -> Pronouns;
 
 Verb meta 'q//' 'quit' 'die' 'uscire' 'fine' 'basta'
-  *           -> Quit;
+  *                                       -> Quit;
 
 Verb meta 'restart' 'ricomincia' 'ricominciare'
-  * 'partita'/'gioco'       -> Restart
-  *           -> Restart;
+  * 'partita'/'gioco'                     -> Restart
+  *                                       -> Restart;
 
 Verb meta 'restore' 'carica' 'caricare' 'ricarica' 'riprendi' 'load'
-  * 'partita'/'gioco'       -> Restore
-  *           -> Restore;
+  * 'partita'/'gioco'                     -> Restore
+  *                                       -> Restore;
 
 Verb meta 'save' 'salva' 'salvare'
-  * 'partita'/'gioco'       -> Save
-  *           -> Save;
+  * 'partita'/'gioco'                     -> Save
+  *                                       -> Save;
 
 Verb meta 'score' 'punteggio'
-  *           -> Score
-  *'completo'/'pieno'       -> FullScore;
+  *                                       -> Score
+  *'completo'/'pieno'                     -> FullScore;
 
 Verb meta 'script' 'transcript' 'trascrizione'
-  *           -> ScriptOn
-  * 'off'/'disattivata'       -> ScriptOff
-  * 'on'/'attivata'       -> ScriptOn;
+  *                                       -> ScriptOn
+  * 'off'/'disattivata'                   -> ScriptOff
+  * 'on'/'attivata'                       -> ScriptOn;
 
 Verb meta 'noscript' 'unscript'
-  *           -> ScriptOff;
+  *                                       -> ScriptOff;
 
 Verb meta 'verify' 'verifica' 'verificare'
-  * 'gioco'         -> Verify
-  *           -> Verify;
+  * 'gioco'                               -> Verify
+  *                                       -> Verify;
 
 Verb meta 'version' 'versione'
-  *           -> Version;
+  *                                       -> Version;
 
 Verb meta 'recording' 'registra' 'registrazione'
-  *           -> CommandsOn
-  * 'on'/'attivata'       -> CommandsOn
-  * 'off'/'disattivata'       -> CommandsOff;
+  *                                       -> CommandsOn
+  * 'on'/'attivata'                       -> CommandsOn
+  * 'off'/'disattivata'                   -> CommandsOff;
 
 Verb meta 'replay'
-  *           -> CommandsRead;
+  *                                       -> CommandsRead;
 
 #Ifndef NO_PLACES;
 Verb meta 'places' 'luoghi' 'posti'
-  *           -> Places;
+  *                                       -> Places;
 
 Verb meta 'objects' 'oggetti'
-  *           -> Objects;
+  *                                       -> Objects;
 
 #Endif; ! NO_PLACES
 
@@ -157,65 +157,65 @@ Verb meta 'objects' 'oggetti'
 #ifdef DEBUG;
 
 Verb meta 'actions'
-  *           -> ActionsOn
-  * 'on'            -> ActionsOn
-  * 'off'           -> ActionsOff;
+  *                                       -> ActionsOn
+  * 'on'                                  -> ActionsOn
+  * 'off'                                 -> ActionsOff;
 
 Verb meta 'changes'
-  *           -> ChangesOn
-  * 'on'            -> ChangesOn
-  * 'off'           -> ChangesOff;
+  *                                       -> ChangesOn
+  * 'on'                                  -> ChangesOn
+  * 'off'                                 -> ChangesOff;
 
 Verb meta 'gonear'
-  * noun            -> Gonear;
+  * noun                                  -> Gonear;
 
 Verb meta 'goto'
-  * number          -> Goto;
+  * number                                -> Goto;
 
 Verb meta 'random'
-  *           -> Predictable;
+  *                                       -> Predictable;
 
 Verb meta 'routines' 'messages'
-  *           -> RoutinesOn
-  * 'on'            -> RoutinesOn
-  * 'off'           -> RoutinesOff;
+  *                                       -> RoutinesOn
+  * 'on'                                  -> RoutinesOn
+  * 'off'                                 -> RoutinesOff;
 
 Verb meta 'scope'
-  *           -> Scope
-  * noun            -> Scope;
+  *                                       -> Scope
+  * noun                                  -> Scope;
 
 Verb meta 'showobj'
-  *           -> Showobj
-  * multi           -> Showobj;
+  *                                       -> Showobj
+  * multi                                 -> Showobj;
 
 Verb meta 'showverb'
   * special         -> Showverb;
 
 
 Verb meta 'timers' 'daemons'
-  *           -> TimersOn
-  * 'on'            -> TimersOn
-  * 'off'           -> TimersOff;
+  *                                       -> TimersOn
+  * 'on'                                  -> TimersOn
+  * 'off'                                 -> TimersOff;
 
 Verb meta 'trace'
-  *           -> TraceOn
-  * number          -> TraceLevel
-  * 'on'            -> TraceOn
-  * 'off'           -> TraceOff;
+  *                                       -> TraceOn
+  * number                                -> TraceLevel
+  * 'on'                                  -> TraceOn
+  * 'off'                                 -> TraceOff;
 
 Verb meta 'abstract'
-  * noun 'to' noun        -> XAbstract;
+  * noun 'to' noun                        -> XAbstract;
 
 Verb meta 'purloin'
-  * multi           -> XPurloin;
+  * multi                                 -> XPurloin;
 
 Verb meta 'tree'
-  *           -> XTree
-  * noun            -> XTree;
+  *                                       -> XTree
+  * noun                                  -> XTree;
 
 #Ifdef TARGET_GLULX;
 Verb meta 'glklist'
-  *           -> Glklist;
+  *                                       -> Glklist;
 
 #Endif; ! TARGET_GLULX;
 
@@ -231,394 +231,394 @@ Verb meta 'glklist'
 
 Verb 'rispondi' 'd@`i' 'di' 'di^' 'dici'
   * topic 'a'/'ad'/'all^'/'allo'/'alla'/'al'/
-    'agli'/'ai'/'alle' creature     -> Answer;
+    'agli'/'ai'/'alle' creature                       -> Answer;
 
 Verb 'chiedi' 'domanda'
   * 'a'/'ad'/'all^'/'allo'/'alla'/'al'/'agli'/
     'ai'/'alle' creature 'circa'/'su'/'sul'/
     'sui'/'sullo'/'sull^'/'sulla'/'sugli'/
     'sulle'/'di'/'dello'/'della'/'dell^'/'dei'/
-    'degli'/'delle' topic       -> Ask
+    'degli'/'delle' topic                             -> Ask
   * 'a'/'ad'/'all^'/'allo'/'alla'/'al'/'agli'/
-    'ai'/'alle' creature        -> Ask
+    'ai'/'alle' creature                              -> Ask
   * 'a'/'ad'/'all^'/'allo'/'alla'/'al'/'agli'/
-    'ai'/'alle' creature noun     -> AskFor
+    'ai'/'alle' creature noun                         -> AskFor
   * noun 'a'/'ad'/'all^'/'allo'/'alla'/'al'/
-    'agli'/'ai'/'alle' creature     -> AskFor reverse
+    'agli'/'ai'/'alle' creature                       -> AskFor reverse
   * 'a'/'ad'/'all^'/'allo'/'alla'/'al'/'agli'/
-    'ai'/'alle' creature 'di' topic   -> AskTo
-  * 'scusa'/'scuse'       -> Sorry
+    'ai'/'alle' creature 'di' topic                   -> AskTo
+  * 'scusa'/'scuse'                                   -> Sorry
   * 'scusa'/'scuse' 'a'/'ad'/'all^'/'allo'/
-    'alla'/'al'/'agli'/'ai'/'alle' creature -> Sorry;
+    'alla'/'al'/'agli'/'ai'/'alle' creature           -> Sorry;
 
 Verb 'rompi' 'colpisci' 'combatti' 'uccidi'
      'tortura' 'lotta' 'sfonda' 'ammazza' 
      'picchia'
-  * noun            -> Attack
-  * noun 'con'/'col' held       -> Attack;
+  * noun                                              -> Attack
+  * noun 'con'/'col' held                             -> Attack;
 
 Verb 'attacca'
-  * noun            -> Attack
-  * noun 'con'/'col' held       -> Attack
+  * noun                                              -> Attack
+  * noun 'con'/'col' held                             -> Attack
   * noun 'a'/'ad'/'all^'/'allo'/'alla'/'al'/
-         'agli'/'ai'/'alle' noun      -> Tie;
+         'agli'/'ai'/'alle' noun                      -> Tie;
 
 Verb 'soffia'
   * 'dentro'/'in'/'nel'/'nello'/'nell^'/
-    'nella'/'negli'/'nelle'/'nei' held    -> Blow
-  * held            -> Blow;
+    'nella'/'negli'/'nelle'/'nei' held                -> Blow
+  * held                                              -> Blow;
 
 Verb 'impreca' 'bestemmia' 'maledici'
-  *           -> Mild
-  * topic           -> Mild;
+  *                                                   -> Mild
+  * topic                                             -> Mild;
 
 Verb 'brucia' 'incendia'
-  * noun            -> Burn
-  * noun 'con'/'col' held       -> Burn;
+  * noun                                              -> Burn
+  * noun 'con'/'col' held                             -> Burn;
 
 Verb 'compra' 'acquista'
-  * noun            -> Buy;
+  * noun                                              -> Buy;
 
 Verb 'scala' 'sali' 'arrampica' 'arrampicati'
   * 'su'/'sul'/'sullo'/'sull^'/'sulla'/'sui'/
-    'sugli'/'sulle'/'a'/'per' noun    -> Climb
-  * noun            -> Climb;
+    'sugli'/'sulle'/'a'/'per' noun                    -> Climb
+  * noun                                              -> Climb;
 
 Verb 'chiudi' 'copri'
-  * noun            -> Close
-  * noun 'con'/'col'/'a' held     -> Lock;
+  * noun                                              -> Close
+  * noun 'con'/'col'/'a' held                         -> Lock;
 
 Verb 'consulta' 
-  * noun 'circa' topic        -> Consult
+  * noun 'circa' topic                                -> Consult
   * noun 'su'/'sul'/'sullo'/'sull^'/'sulla'/
     'sui'/'sugli'/'sulle'/'sopra' topic   -> Consult;
 
 Verb 'taglia' 'affetta' 'sfronda' 'sfoltisci'
      'spacca' 'strappa'
-  * noun            -> Cut
-  * noun 'con'/'col' held       -> Cut;
+  * noun                                              -> Cut
+  * noun 'con'/'col' held                             -> Cut;
 
 Verb 'scava'
-  * noun            -> Dig
-  * noun 'con'/'col' held       -> Dig;
+  * noun                                              -> Dig
+  * noun 'con'/'col' held                             -> Dig;
 
 Verb 'bevi' 'trangugia' 'sorseggia'
-  * noun            -> Drink;
+  * noun                                              -> Drink;
 
 Verb 'lascia' 'lancia' 'abbandona' 'posa'
-  * multiheld         -> Drop
+  * multiheld                                         -> Drop
   * multiexcept 'dentro'/'in'/'nel'/'nello'/
     'nell^'/'nella'/'negli'/'nelle'/
-    'nei' noun          -> Insert
+    'nei' noun                                        -> Insert
   * multiexcept 'su'/'sul'/'sullo'/'sull^'/
     'sulla'/'sui'/'sugli'/'sulle'/
-    'sopra' noun          -> PutOn
+    'sopra' noun                                      -> PutOn
   * held 'a'/'ad'/'all^'/'allo'/'alla'/'al'/
     'agli'/'ai'/'alle'/'su'/'sul'/'sullo'/
     'sull^'/'sulla'/'sui'/'sugli'/'sulle'/
     'sopra'/'contro'/'dentro'/'in'/'nel'/
     'nello'/'nell^'/'nella'/'negli'/'nelle'/
-    'nei' noun          -> ThrowAt
-  * noun=ADirection       -> Go
-  * noun            -> Exit;
+    'nei' noun                                        -> ThrowAt
+  * noun=ADirection                                   -> Go
+  * noun                                              -> Exit;
 
 Verb 'mangia'
-  * held            -> Eat;
+  * held                                              -> Eat;
 
 Verb 'svuota' 'versa' 'rovescia'
-  * noun            -> Empty
+  * noun                                              -> Empty
   * noun 'su'/'sul'/'sullo'/'sull^'/'sulla'/
-    'sui'/'sugli'/'sulle'/'sopra' noun    -> EmptyT;
+    'sui'/'sugli'/'sulle'/'sopra' noun                -> EmptyT;
 
 Verb 'entra' 'attraversa' 'visita'
-  *           -> GoIn
-  * 'dentro'          -> GoIn
+  *                                                   -> GoIn
+  * 'dentro'                                          -> GoIn
   * 'dentro'/'in'/'nel'/'nello'/'nell^'/
-    'nella'/'negli'/'nelle'/'nei' noun    -> Enter
+    'nella'/'negli'/'nelle'/'nei' noun                -> Enter
   * 'dentro' 'a'/'ad'/'all^'/'allo'/'alla'/
-    'al'/'agli'/'ai'/'alle' noun      -> Enter
-  * noun            -> Enter;
+    'al'/'agli'/'ai'/'alle' noun                      -> Enter
+  * noun                                              -> Enter;
 
 Verb 'esamina' 'x//' 'descrivi' 'osserva'
-  * noun            -> Examine
-  * 'con' 'attenzione'/'attentamente' noun  -> Search
-  * noun 'con' 'attenzione'/'attentamente'  -> Search;
+  * noun                                              -> Examine
+  * 'con' 'attenzione'/'attentamente' noun            -> Search
+  * noun 'con' 'attenzione'/'attentamente'            -> Search;
 
 Verb 'fuori' 'esci'
-  *           -> Exit
+  *                                                   -> Exit
   * 'da'/'dal'/'dallo'/'dalla'/'dall^'/
-    'dai'/'dagli'/'dalle'/'di' noun   -> Exit;
+    'dai'/'dagli'/'dalle'/'di' noun                   -> Exit;
 
 Verb 'riempi' 'colma'
-  * noun            -> Fill;
+  * noun                                              -> Fill;
 
 Verb 'dai' 'paga' 'offri' 'da'
   * held 'a'/'ad'/'all^'/'allo'/'alla'/
-    'al'/'agli'/'ai'/'alle' creature    -> Give
+    'al'/'agli'/'ai'/'alle' creature                  -> Give
   * 'a'/'ad'/'all^'/'allo'/'alla'/'al'/
-    'agli'/'ai'/'alle' creature held    -> Give reverse;
+    'agli'/'ai'/'alle' creature held                  -> Give reverse;
 
 
 Verb 'vai' 'cammina' 'corri' 'va'
-  *           -> VagueGo
-  * 'fuori'/'via'         -> Exit
-  * 'a'/'ad'/'verso' noun=ADirection    -> Go
-  * noun            -> Enter
-  * 'dentro'          -> GoIn
+  *                                                   -> VagueGo
+  * 'fuori'/'via'                                     -> Exit
+  * 'a'/'ad'/'verso' noun=ADirection                  -> Go
+  * noun                                              -> Enter
+  * 'dentro'                                          -> GoIn
   * 'in'/'nel'/'nello'/'nell^'/'nella'/'nei'/
     'negli'/'nelle'/'dentro'/'attraverso'/
     'a'/'ad'/'all^'/'allo'/'alla'/'al'/'agli'/
-    'ai'/'alle' noun        -> Enter
+    'ai'/'alle' noun                                  -> Enter
   * 'su'/'sul'/'sullo'/'sull^'/'sulla'/'sui'/
-    'sugli'/'sulle'/'sopra' noun      -> Climb;
+    'sugli'/'sulle'/'sopra' noun                      -> Climb;
 
 Verb 'in' 'dentro'
-  *           -> GoIn;
+  *                                                   -> GoIn;
 
 Verb 'inserisci'
   * multiexcept 'dentro'/'in'/'nel'/'nello'/
     'nell^'/'nella'/'negli'/'nelle'/
-    'nei' noun          -> Insert;
+    'nei' noun                                        -> Insert;
 
 Verb 'inventario' 'inv' 'i//'
-  *           -> Inv
-  * 'esteso'          -> InvTall
-  * 'completo'          -> InvWide;
+  *                                                   -> Inv
+  * 'esteso'                                          -> InvTall
+  * 'completo'                                        -> InvWide;
 
 Verb 'salta'
-  *           -> Jump
+  *                                                   -> Jump
   * 'su'/'sul'/'sullo'/'sull^'/'sulla'/'sui'/
-    'sugli'/'sulle'/'sopra' noun      -> JumpOver;
+    'sugli'/'sulle'/'sopra' noun                      -> JumpOver;
 
 Verb 'bacia' 'abbraccia'
-  * creature          -> Kiss;
+  * creature                                          -> Kiss;
 
 Verb 'senti' 'ascolta'
-  *           -> Listen
-  * noun            -> Listen;
+  *                                                   -> Listen
+  * noun                                              -> Listen;
 
 Verb 'serra' 'blocca'
-  * noun 'con'/'col' held       -> Lock;
+  * noun 'con'/'col' held                             -> Lock;
 
 Verb 'guarda' 'g//' 'vedi' 'l//'
-  *           -> Look
-  * noun            -> Examine
+  *                                                   -> Look
+  * noun                                              -> Examine
   * 'dentro'/'in'/'nel'/'nello'/'nell^'/'nella'/
     'negli'/'nelle'/'nei'/'attraverso'/'su'/
     'sul'/'sullo'/'sull^'/'sulla'/'sui'/'sugli'/
-    'sulle'/'sopra'/'tra'/'fra' noun    -> Search
-    * 'con' 'attenzione'/'attentamente' noun    -> Search
-  * noun 'con' 'attenzione'/'attentamente'  -> Search
-  * 'sotto' noun          -> LookUnder
+    'sulle'/'sopra'/'tra'/'fra' noun                  -> Search
+    * 'con' 'attenzione'/'attentamente' noun          -> Search
+  * noun 'con' 'attenzione'/'attentamente'            -> Search
+  * 'sotto' noun                                      -> LookUnder
   * topic 'dentro'/'in'/'nel'/'nello'/'nell^'/
-    'nella'/'negli'/'nelle'/'nei' noun    -> Consult
-  * noun=ADirection       -> Examine
-  * 'a'/'ad'/'verso' noun=ADirection        -> Examine;
+    'nella'/'negli'/'nelle'/'nei' noun                -> Consult
+  * noun=ADirection                                   -> Examine
+  * 'a'/'ad'/'verso' noun=ADirection                  -> Examine;
 
 Verb 'no'
-  *           -> No;
+  *                                                   -> No;
 
 Verb 'apri' 'scopri'
-  * noun            -> Open
-  * noun 'con'/'col'/'a' held     -> Unlock;
+  * noun                                              -> Open
+  * noun 'con'/'col'/'a' held                         -> Unlock;
 
 Verb 'pela' 'sbuccia'
-  * noun            -> Take;
+  * noun                                              -> Take;
 
 Verb 'prega'
-  *           -> Pray;
+  *                                                   -> Pray;
 
 Verb 'tira' 'trascina'
-  * noun            -> Pull;
+  * noun                                              -> Pull;
 
 Verb 'premi' 'muovi' 'spingi'
-  * noun            -> Push
-  * noun 'verso'/'a' noun=ADirection    -> PushDir
+  * noun                                              -> Push
+  * noun 'verso'/'a' noun=ADirection                  -> PushDir
   * noun 'a'/'ad'/'all^'/'allo'/'alla'/'al'/
-    'agli'/'ai'/'alle' noun     -> PushDir;
+    'agli'/'ai'/'alle' noun                           -> PushDir;
 
 
 ! 21 Dic 2003: Tolto "METTITI" come sinonimo di METTI
 ! Vedi file INFIT.OSS per eventuali commenti.
 
 Verb 'metti'
-  * held            -> Wear
-  * 'gi@`u'/'giu'/'giu^' multiheld    -> Drop
-  * multiheld 'gi@`u'/'giu'     -> Drop
+  * held                                              -> Wear
+  * 'gi@`u'/'giu'/'giu^' multiheld                    -> Drop
+  * multiheld 'gi@`u'/'giu'                           -> Drop
   * multiexcept 'dentro'/'in'/'nel'/'nello'/
     'nell^'/'nella'/'negli'/'nelle'/
-    'nei' noun          -> Insert
-    * multiexcept 'dentro' 'a'/'ad'/'all^'/'allo'/
-    'alla'/'al'/'agli'/'ai'/'alle' noun -> Insert
+    'nei' noun                                        -> Insert
+  * multiexcept 'dentro' 'a'/'ad'/'all^'/'allo'/
+    'alla'/'al'/'agli'/'ai'/'alle' noun               -> Insert
   * multiexcept 'su'/'sul'/'sullo'/'sull^'/
     'sulla'/'sui'/'sugli'/'sulle'/
-    'sopra' noun          -> PutOn;
+    'sopra' noun                                      -> PutOn;
 
 Verb 'leggi'
-  * noun            -> Examine
+  * noun                                              -> Examine
   * 'circa' topic 'dentro'/'in'/'nel'/'nello'/
     'nell^'/'nella'/'negli'/'nelle'/
-    'nei' noun          -> Consult
+    'nei' noun                                        -> Consult
   * topic 'dentro'/'in'/'nel'/'nello'/'nell^'/
-    'nella'/'negli'/'nelle'/'nei' noun    -> Consult;
+    'nella'/'negli'/'nelle'/'nei' noun                -> Consult;
 
 Verb 'rimuovi' 'togli'
-  * held            -> Disrobe
-  * worn            -> Disrobe
-  * multi           -> Take
+  * held                                              -> Disrobe
+  * worn                                              -> Disrobe
+  * multi                                             -> Take
   * multiinside 'da'/'dal'/'dallo'/'dalla'/
-    'dall^'/'dagli'/'dalle'/'dai' noun    -> Remove;
+    'dall^'/'dagli'/'dalle'/'dai' noun                -> Remove;
 
 Verb 'pulisci' 'strofina' 'spolvera' 'ripulisci' 
      'lucida' 'lustra'
-  * noun            -> Rub;
+  * noun                                              -> Rub;
 
 Verb 'cerca' 'trova' 'ricerca' 'fruga'
-! * noun            -> Search
+! * noun                                              -> Search
   * 'dentro'/'in'/'nel'/'nello'/'nell^'/'nella'/
-    'negli'/'nelle'/'nei'/'fra'/'tra' noun  -> Search
+    'negli'/'nelle'/'nei'/'fra'/'tra' noun            -> Search
   * topic 'dentro'/'in'/'nel'/'nello'/'nell^'/
     'nella'/'negli'/'nelle'/'nei'/'fra'/
-    'tra' noun          -> Consult reverse
+    'tra' noun                                        -> Consult reverse
   * 'dentro'/'in'/'nel'/'nello'/'nell^'/'nella'/
     'negli'/'nelle'/'nei'/'fra'/
-    'tra' noun topic        -> Consult;
+    'tra' noun topic                                  -> Consult;
 
 Verb 'imposta'
-  * noun            -> Set
-  * noun 'a'/'su' special       -> SetTo;
+  * noun                                              -> Set
+  * noun 'a'/'su' special                             -> SetTo;
 
 Verb 'mostra' 'presenta'
   * held 'a'/'ad'/'all^'/'allo'/'alla'/'al'/
-    'agli'/'ai'/'alle' creature     -> Show
+    'agli'/'ai'/'alle' creature                       -> Show
   * 'a'/'ad'/'all^'/'allo'/'alla'/'al'/'agli'/
-    'ai'/'alle' creature held     -> Show reverse;
+    'ai'/'alle' creature held                         -> Show reverse;
 
 Verb 'merda' 'cazzo' 'dannazione' 'porco'
-  *           -> Strong;
+  *                                                   -> Strong;
 
 Verb 'canta'
-  *           -> Sing;
+  *                                                   -> Sing;
 
 Verb 'siedi' 'siediti' 'sdraiati'
   * 'su'/'sul'/'sullo'/'sull^'/'sulla'/'sui'/
-    'sugli'/'sulle'/'sopra' noun      -> Enter
+    'sugli'/'sulle'/'sopra' noun                      -> Enter
   * 'a'/'ad'/'all^'/'allo'/'alla'/'al'/'agli'/
-    'ai'/'alle' noun        -> Enter
+    'ai'/'alle' noun                                  -> Enter
   * 'dentro'/'in'/'nel'/'nello'/'nell^'/
-    'nella'/'negli'/'nelle'/'nei' noun    -> Enter;
+    'nella'/'negli'/'nelle'/'nei' noun                -> Enter;
 
 Verb 'dormi' 'sonnecchia'
-  *           -> Sleep;
+  *                                                   -> Sleep;
 
 Verb 'annusa' 'odora'
-  *           -> Smell
-  * noun            -> Smell;
+  *                                                   -> Smell
+  * noun                                              -> Smell;
 
 Verb 'spiacente' 'scusa'
-  *           -> Sorry;
+  *                                                   -> Sorry;
 
 Verb 'schiaccia' 'spremi' 'spiaccica'
-  * noun            -> Squeeze;
+  * noun                                              -> Squeeze;
 
 Verb 'stai' 'sta'
   * 'su'/'sul'/'sullo'/'sull^'/'sulla'/'sui'/
-    'sugli'/'sulle'/'sopra' noun      -> Enter
+    'sugli'/'sulle'/'sopra' noun                      -> Enter
   * 'dentro'/'in'/'nel'/'nello'/'nell^'/
-    'nella'/'negli'/'nelle'/'nei' noun    -> Enter;
+    'nella'/'negli'/'nelle'/'nei' noun                -> Enter;
 
 Verb 'nuota'
-  *           -> Swim;
+  *                                                   -> Swim;
 
 Verb 'scuoti'
-  * noun            -> Swing;
+  * noun                                              -> Swing;
 
 Verb 'attiva' 'accendi'
-  * noun            -> Switchon;
+  * noun                                              -> Switchon;
 
 Verb 'disattiva' 'spegni'
-  * noun            -> Switchoff;
+  * noun                                              -> Switchoff;
 
 Verb 'prendi' 'trasporta' 'afferra' 'raccogli'
-  * multi           -> Take
+  * multi                                             -> Take
   * multiinside 'da'/'dal'/'dallo'/'dalla'/
-    'dall^'/'dagli'/'dalle'/'dai' noun    -> Remove;
+    'dall^'/'dagli'/'dalle'/'dai' noun                -> Remove;
 
 Verb 'assaggia' 'assapora' 'gusta'
-  * noun            -> Taste;
+  * noun                                              -> Taste;
 
 Verb 'parla'
   * 'a'/'ad'/'all^'/'allo'/'alla'/'al'/'agli'/
     'ai'/'alle'/'con'/'col' creature 'circa'/'su'/
     'sul'/'sullo'/'sull^'/'sulla'/'sugli'/'sui'/
     'sulle'/'di'/'dello'/'della'/'dell^'/'dei'/
-    'degli'/'delle' topic       -> Tell
+    'degli'/'delle' topic                             -> Tell
   * 'a'/'ad'/'all^'/'allo'/'alla'/'al'/'agli'/
-    'ai'/'alle'/'con'/'col' creature    -> Tell;
+    'ai'/'alle'/'con'/'col' creature                  -> Tell;
 
 Verb 'pensa' 'medita' 'rifletti'
-  *           -> Think;
+  *                                                   -> Think;
 
 Verb 'lega' 'fissa' 'congiungi' 'unisci' 
      'allaccia' 'annoda'
-  * noun            -> Tie
+  * noun                                              -> Tie
   * noun 'a'/'ad'/'all^'/'allo'/'alla'/'al'/
-    'agli'/'ai'/'alle' noun     -> Tie
-  * noun 'con'/'col' noun       -> Tie;
+    'agli'/'ai'/'alle' noun                           -> Tie
+  * noun 'con'/'col' noun                             -> Tie;
 
 Verb 'tocca' 'accarezza' 'palpa' 'carezza'
-  * noun            -> Touch;
+  * noun                                              -> Touch;
 
 Verb 'trasferisci' 'sposta'
-  * noun            -> Push
+  * noun                                              -> Push
   * noun 'su'/'sul'/'sullo'/'sull^'/'sulla'/
-    'sui'/'sugli'/'sulle'/'sopra' noun    -> Transfer
+    'sui'/'sugli'/'sulle'/'sopra' noun                -> Transfer
   * noun 'dentro'/'in'/'nel'/'nello'/'nell^'/
-    'nella'/'negli'/'nelle'/'nei' noun    -> Transfer;
+    'nella'/'negli'/'nelle'/'nei' noun                -> Transfer;
 
 Verb 'gira' 'ruota'
-  * noun            -> Turn
-  * noun 'a on'/'su on'       -> Switchon
-  * noun 'a off'/'su off'       -> Switchoff;
+  * noun                                              -> Turn
+  * noun 'a on'/'su on'                               -> Switchon
+  * noun 'a off'/'su off'                             -> Switchoff;
 
 Verb 'agita' 'agitati'
-  * noun            -> Wave;
+  * noun                                              -> Wave;
 
 Verb 'saluta'
-! *           -> WaveHands
-  * creature          -> WaveHands;
+! *                                                   -> WaveHands
+  * creature                                          -> WaveHands;
 
 Verb 'indossa'
-  * held            -> Wear;
+  * held                                              -> Wear;
 
 Verb 'si' 's@`i'
-  *           -> Yes;
+  *                                                   -> Yes;
 
 Verb 'scassina' 'sblocca' 'forza'
-  * noun 'con'/'col'/'a' held     -> Unlock;
+  * noun 'con'/'col'/'a' held                         -> Unlock;
 
 Verb 'aspetta' 'attendi' 'z//'
-  *           -> Wait;
+  *                                                   -> Wait;
 
 Verb 'sveglia' 'svegliati' 'risveglia' 'risvegliati'
-  *           -> Wake
-  * creature          -> WakeOther;
+  *                                                   -> Wake
+  * creature                                          -> WakeOther;
 
 Verb 'scendi'
-  *           -> Exit
+  *                                                   -> Exit
   * 'da'/'dal'/'dallo'/'dalla'/'dall^'/
-    'dai'/'dagli'/'dalle' noun      -> Exit
-  * noun            -> Exit;
+    'dai'/'dagli'/'dalle' noun                        -> Exit
+  * noun                                              -> Exit;
 
 Verb 'fai' 'fa'
-  *           -> GenericVerb
-  * 'inventario'          -> Inv
+  *                                                   -> GenericVerb
+  * 'inventario'                                      -> Inv
   * 'vedere' held 'a'/'ad'/'all^'/'allo'/'alla'/
-    'al'/'agli'/'ai'/'alle' creature    -> Show
+    'al'/'agli'/'ai'/'alle' creature                  -> Show
   * 'vedere' 'a'/'ad'/'all^'/'allo'/'alla'/'al'/
-    'agli'/'ai'/'alle' creature held    -> Show reverse
+    'agli'/'ai'/'alle' creature held                  -> Show reverse
   * held 'vedere' 'a'/'ad'/'all^'/'allo'/
-    'alla'/'al'/'agli'/'ai'/'alle' creature -> Show;
+    'alla'/'al'/'agli'/'ai'/'alle' creature           -> Show;
 
 
 
