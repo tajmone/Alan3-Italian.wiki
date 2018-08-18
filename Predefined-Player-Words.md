@@ -34,23 +34,9 @@ The follwing table resumes the predefined _player words_ of the supported langua
 
 | language |         ALL         |      AND      |        BUT        |     THEM     |            NOISE             |
 |----------|---------------------|---------------|-------------------|--------------|------------------------------|
-| English  | `all`, `everything` | `and`, `then` | `but`, `except`   | `them`       | `go`, _`the`_\*                  |
+| English  | `all`, `everything` | `and`, `then` | `but`, `except`   | `them`       | `go`, `the`                  |
 | Swedish  | `alla`, `allt`      | `och`         | `förutom`, `utom` | `dem`, `dom` | `gå`                         |
 | German   | `alles`             | `und`         | `ausser`          | `sie`        | `das`, `der`, `die`, `gehen` |
-
-> __`the`\* WARNING__ — Contrary to what stated in Alan's _Reference Manual_, __`the` _is not_ a NOISE WORD__ (as can be seen from Alan source code below).
-> 
-> This wrong information has led me to go round in circles for over a week, because I was attempting to create synonyms for `'the'` and getting the following compiler error:
-> 
-> ```
-> 321 W : Synonym target word 'the' not defined.
-> ```
-> 
-> I had then jumped to the (erroneous) conclusion that the hardcoded Player Words (or some of them) could not localized by creating synonyms with their Italian equivalents, and that these were being handled opaquely by the compiler and that there would be no other solution to the problem except by adding Italian as a new supported language fully hardcoded in Alan source files.
-> 
->  But when I tried to create a synonym for `go`, and succeeded, I realized that the problem was due the fact that `the` is _not_ a NOISE WORD, and that indeed _it is possible_ to create custom synonyms for all the Player Words.
->  
->  Unfortunately, the Appendix sections dealing with localizing Alan to other languages are yet in TBD stage, and Player Words are currently not documented in depth, so we have to gain insight by testing them in compiled adventure files, or by looking at the Alan source code — the latter being the safest approach, because as seen with the noise word `the`, the Manual doesn' always reflect the current state of the language. 
 
 
 # Changing The Predefined Player Words
