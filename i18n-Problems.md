@@ -1,4 +1,4 @@
-This page illustrates some problems encountered while implementing the Italian translation of Alan Standard Library, their workarounds and the known limitations for which I couldn't fina any workaround.
+This page illustrates some problems encountered while implementing the Italian translation of Alan Standard Library, their workarounds and the known limitations for which I couldn't find any workaround.
 
 Some of these problems might affect internationalization of Alan to other languages too, and not just Italian; so I hope this document might be of guidance to anyone embarking on the task of translating the Alan library to another locale.
 
@@ -39,6 +39,13 @@ The source file is well commented and (hopefully) self explaining. It brings to 
 The [full source of the file](#full-example-sourcecode) is reproduced at the end of this page.
 
 ## Contracted Prepositions
+
+> __IMPORTANT!!!__ — The problem mentioned here, relating to handling apostrophes in tokens, has now been solved by a new feature (see commit [1bfc8f7]) that will be available in __Alan 3.0beta7__. The feature is also available in the [developer snaphshot] of Alan [3.0beta6 build 1852].
+
+[3.0beta6 build 1852]: https://www.alanif.se/download-alan-v3/development-snapshots/development-snapshots/build1852 "Go to Alan 3.0beta6 build 1852 download page"
+[developer snaphshot]: https://www.alanif.se/download-alan-v3/development-snapshots/development-snapshots "Go to the Developer Snapshots page on Alan website"
+
+[1bfc8f7]: https://bitbucket.org/alanif/alan/commits/1bfc8f772d8453aeae23c1f4810f95a3eeafe6f9 "View commit 1bfc8f7 on upstream Alan repository on Bitbucket"
 
 In Italian, some nouns require a preposition in contracted form with apostrophe, which doesn't allow space separation with the noun that follows it. This introduces a problem in Alan because the parser will see the preposition and noun as a single token.
 
